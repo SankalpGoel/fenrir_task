@@ -1,0 +1,70 @@
+8 Ball Pool Online Gaming Website — Scope of Work
+
+Summary
+The freelancer builds one responsive, front-end-only website made of five
+screen areas, backed by static mock data, and submits it as source code plus
+a production build. All five screen areas must be produced. The site runs in
+the browser with no backend.
+
+In Scope
+
+1. Homepage and game lobby
+   - Fixed top navigation bar 72 px tall on every screen.
+   - Hero band (480 px desktop, 360 px mobile) with the "Play Now" button
+     (220 x 56 px) and the tagline "Rack 'Em Up.".
+   - "Players Online" counter that counts up from 0 over 1200 ms.
+   - Three game-mode cards (Ranked 1v1, Casual, Practice), 320 x 200 px desktop.
+   - Top-players strip showing the top five leaderboard entries.
+
+2. Registration and login
+   - Routes /register and /login with client-side validation against mock data.
+   - Username 3 to 20 characters, RFC 5322 email, password 8+ characters with
+     at least one letter and one number, matching confirm-password.
+   - Inline error messages in #E23B3B; successful submit redirects to /profile.
+   - No real authentication, hashing, or server call.
+
+3. Game room
+   - Route /game with a 960 x 540 px (16:9) embed/iframe-ready container that
+     scales to full width on mobile.
+   - Placeholder labeled "Game Module Loads Here".
+   - Scoreboard with the active turn highlighted in #2E7D32.
+   - Working Forfeit and Rematch buttons; a turn-timer ring counting from 30 s.
+
+4. Leaderboard
+   - Route /leaderboard reading leaderboard.json.
+   - Table of the top 50 players, sortable by Wins and by Rank.
+   - Gold, silver, and bronze badges on the top three ranks.
+
+5. Player profile
+   - Routes /profile and /profile/:id reading user.json and matches.json.
+   - Avatar 128 x 128 px, stats grid, win/loss bar, and the last 10 matches.
+
+6. Responsive build
+   - Layouts from 320 px to 1920 px with no horizontal page scroll.
+   - Navigation collapses to a hamburger menu at 768 px or below.
+   - Packaged as a runnable static build (dist) with a README.
+
+Mock Data (created by the freelancer in /data)
+   - leaderboard.json: 50 player objects.
+   - user.json: one player profile object.
+   - matches.json: 10 recent match result objects.
+
+Deliverables
+   - HTML, CSS, and JavaScript or React 18 source.
+   - /data/leaderboard.json, /data/user.json, /data/matches.json.
+   - Production build (dist).
+   - README.md with setup, run, build, structure, and game-module mount steps.
+   - Delivered in one project folder named in first_last format.
+
+Provided Input
+   - reference_image.png: a composed mockup of the Homepage, Game Room,
+     Leaderboard, and Player Profile screens. No other asset file is supplied.
+
+Out of Scope
+   - The 8 Ball Pool physics engine, ball simulation, or playable gameplay.
+   - Any backend, database, REST or GraphQL API, or server-side rendering.
+   - Real authentication, password hashing, or persistence beyond mock state
+     and localStorage.
+   - Real multiplayer, matchmaking servers, or websockets.
+   - Payments, coin purchases, or ads.
+   - A light-mode theme or any screen not listed above.

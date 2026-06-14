@@ -1,0 +1,38 @@
+8 Ball Pool Online Gaming Website — Project Overview
+
+Product
+A browser-based online gaming website built around the classic 8 Ball Pool
+experience, built for CueNova Studios. It is the public-facing portal that
+surrounds the game: a homepage with a game lobby, registration and login,
+a game room, a leaderboard, and a player profile.
+
+Purpose
+Give casual players a fast, marketing-ready destination where they can
+register, view their stats, climb a leaderboard, and drop into a game room
+in a single click. The build also establishes the visual language for the
+CueNova Studios 8 Ball Pool product line.
+
+Target Users
+Everyday desktop and mobile players aged 16 to 40 who play in short, frequent
+sessions. The interface must load quickly, respond immediately, and work down
+to a 320 px viewport.
+
+Feature Set
+- Homepage and lobby: fixed top navigation, a hero with a "Play Now" button,
+  a live "Players Online" count-up, three game-mode cards (Ranked 1v1, Casual,
+  Practice), and a top-players strip.
+- Registration and login: two forms validated against mock data, with inline
+  errors and a redirect to the profile on success.
+- Game room: a 960x540, 16:9, embed/iframe-ready table container with a
+  placeholder, a scoreboard with active-turn highlight, Forfeit and Rematch
+  buttons, and a 30-second turn-timer ring.
+- Leaderboard: a sortable table of the top 50 players read from leaderboard.json.
+- Player profile: avatar, stats grid, win/loss bar, and the last 10 matches,
+  read from user.json and matches.json.
+- Responsive design from 320 px to 1920 px with a dark theme.
+
+Constraints
+Front-end only. No backend, database, or live multiplayer. All dynamic content
+is sourced from static JSON files. The 8 Ball Pool physics engine is mounted
+externally into the game room and is out of scope. The build deploys as static
+files to any static host with no server configuration.

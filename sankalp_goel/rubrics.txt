@@ -1,0 +1,44 @@
+8 Ball Pool Online Gaming Website - Evaluation Rubric
+
+| S.No | Rubric |
+|---|---|
+| 1 | A route at `/` renders the homepage lobby. |
+| 2 | A route `/register` renders the registration form. |
+| 3 | A route `/login` renders the login form. |
+| 4 | A route `/game` renders the game room. |
+| 5 | A route `/leaderboard` renders the leaderboard. |
+| 6 | A route `/profile/:id` renders a player profile. |
+| 7 | A fixed top navigation bar 72 px tall appears on every screen. |
+| 8 | The navigation collapses to a hamburger menu at viewport widths of 768 px or below. |
+| 9 | No horizontal page scroll appears at any viewport width down to 320 px. |
+| 10 | The hero band is 480 px tall on desktop. |
+| 11 | The primary call-to-action button displays the label "Play Now". |
+| 12 | The "Play Now" button measures 220 px by 56 px. |
+| 13 | The "Players Online" counter animates a count-up starting from 0 over 1200 ms. |
+| 14 | The lobby displays exactly three game-mode cards. |
+| 15 | Each game-mode card measures 320 px by 200 px on desktop. |
+| 16 | A top-players strip displays the top five leaderboard entries. |
+| 17 | The registration username field rejects values outside 3 to 20 characters. |
+| 18 | The registration password field rejects values shorter than 8 characters. |
+| 19 | The confirm-password field rejects a value that does not match the password. |
+| 20 | Invalid form fields display an inline error message in color #E23B3B. |
+| 21 | A successful registration submit redirects to the profile page. |
+| 22 | A successful login submit redirects to the profile page. |
+| 23 | The game room table container measures 960 px by 540 px on desktop. |
+| 24 | The game room placeholder displays the text "Game Module Loads Here". |
+| 25 | The scoreboard highlights the active turn using color #2E7D32. |
+| 26 | The game room includes a Forfeit button. |
+| 27 | The game room includes a Rematch button. |
+| 28 | A turn-timer ring counts down from 30 seconds. |
+| 29 | The leaderboard displays 50 player rows. |
+| 30 | The leaderboard sorts rows by the Wins column. |
+| 31 | The leaderboard sorts rows by the Rank column. |
+| 32 | Each of the top three leaderboard ranks displays a medal badge. |
+| 33 | The player profile avatar measures 128 px by 128 px. |
+| 34 | The player profile lists the last 10 match results. |
+| 35 | Headings render in the Rajdhani typeface. |
+| 36 | Body text renders in the Inter typeface. |
+| 37 | The /data folder contains a file named leaderboard.json. |
+| 38 | The /data folder contains a file named user.json. |
+| 39 | The /data folder contains a file named matches.json. |
+| 40 | All dynamic content loads from static JSON files. |
